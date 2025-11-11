@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 960px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.input-box button {
+  padding: 10px;
+  font-size: 18px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.input-box button:hover {
+  background-color: #2980b9;
+}
+
+.result-block {
+  margin-bottom: 40px;
+  padding: 15px;
+  background-color: #eef;
+  border-radius: 10px;
+}
+
+.result-block h2 {
+  color: #2c3e50;
+}
+
+.sequence-box {
+  background-color: #fff;
+  padding: 10px;
+  border: 1px solid #aaa;
+  margin-bottom: 15px;
+  font-family: monospace;
+  white-space: pre-wrap;
+}
+
+.seek-table {
+  overflow-x: auto;
+  margin-bottom: 15px;
+}
+
+.seek-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.seek-table th, .seek-table td {
+  border: 1px solid #666;
+  padding: 8px;
+  text-align: center;
+}
+
+.result-block canvas {
+  max-width: 400px;
+  max-height: 250px;
+  display: block;
+  margin: 0 auto;
+}

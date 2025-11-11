@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Disk Scheduling Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Disk Scheduling Simulator</h1>
+    <div class="input-box">
+      <label for="headInput">Initial Head Position:</label>
+      <input type="number" id="headInput" placeholder="e.g. 50" />
+      <label for="queueInput">Disk Queue (comma separated):</label>
+      <input type="text" id="queueInput" placeholder="e.g. 82,170,43,140,24,16,190" />
+      <button onclick="runAll()">Run Simulation</button>
+    </div>
+    <div id="outputContainer"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
